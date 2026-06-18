@@ -1,6 +1,6 @@
 # Excel Formula Snapshot (Excel 公式快照工具)
 
-[![AI Assisted](https://img.shields.io/badge/AI-Assisted_by_DeepSeek-4A6CF7?logo=openai&logoColor=white)](https://github.com/your-repo)
+[![AI Assisted](https://img.shields.io/badge/AI-Assisted_by_DeepSeek-4A6CF7?logo=openai&logoColor=white)](https://github.com/awzh/Excel-Formula-Snapshot)
 
 ## 💡 关于本项目
 
